@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+
+# Build Outputs
+.next/
+dist/
+build/
+*.pyc
+
+# Environment & Secrets
+.env
+.env.local
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Agent Artifacts
+.gemini/
+.agent/
+brain/
